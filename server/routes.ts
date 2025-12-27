@@ -72,6 +72,7 @@ export async function registerRoutes(
     const movies_data = [
       {
         title: "Spider-Man: No Way Home",
+        status: "now_showing",
         description: "With Spider-Man's identity now revealed, Peter Parker must ask Doctor Strange for help.",
         genre: "Action, Sci-Fi",
         rating: "PG-13",
@@ -87,6 +88,7 @@ export async function registerRoutes(
       },
       {
         title: "Inception",
+        status: "now_showing",
         description: "A skilled thief steals corporate secrets through the use of dream-sharing technology.",
         genre: "Sci-Fi, Thriller",
         rating: "PG-13",
@@ -102,6 +104,7 @@ export async function registerRoutes(
       },
       {
         title: "The Dark Knight",
+        status: "now_showing",
         description: "The Joker wreaks havoc on Gotham and forces Batman to confront his own moral code.",
         genre: "Action, Crime",
         rating: "PG-13",
@@ -117,6 +120,7 @@ export async function registerRoutes(
       },
       {
         title: "Pathaan",
+        status: "now_showing",
         description: "A RAW agent uncovers a dangerous conspiracy that threatens the entire nation.",
         genre: "Action, Thriller",
         rating: "A",
@@ -132,6 +136,7 @@ export async function registerRoutes(
       },
       {
         title: "Avatar: The Way of Water",
+        status: "now_showing",
         description: "Jake Sully's family is threatened and he must fight to protect them on Pandora.",
         genre: "Sci-Fi, Adventure",
         rating: "PG-13",
@@ -147,6 +152,7 @@ export async function registerRoutes(
       },
       {
         title: "Avengers: Endgame",
+        status: "now_showing",
         description: "Earth's mightiest heroes face off against Thanos to save the universe.",
         genre: "Action, Sci-Fi",
         rating: "PG-13",
@@ -162,6 +168,7 @@ export async function registerRoutes(
       },
       {
         title: "Interstellar",
+        status: "now_showing",
         description: "A team of astronauts travel through a wormhole to find a new habitable planet.",
         genre: "Sci-Fi, Drama",
         rating: "PG-13",
@@ -177,6 +184,7 @@ export async function registerRoutes(
       },
       {
         title: "The Matrix",
+        status: "now_showing",
         description: "A computer hacker learns about the true nature of reality and his role in it.",
         genre: "Sci-Fi, Action",
         rating: "R",
@@ -192,6 +200,7 @@ export async function registerRoutes(
       },
       {
         title: "Dune",
+        status: "coming_soon",
         description: "Paul Atreides travels to the dangerous planet Arrakis to ensure the future of his family.",
         genre: "Sci-Fi, Drama",
         rating: "PG-13",
@@ -207,6 +216,7 @@ export async function registerRoutes(
       },
       {
         title: "Oppenheimer",
+        status: "coming_soon",
         description: "The story of American scientist J. Robert Oppenheimer during the Manhattan Project.",
         genre: "Drama, History",
         rating: "R",
@@ -222,6 +232,7 @@ export async function registerRoutes(
       },
       {
         title: "Gladiator",
+        status: "coming_soon",
         description: "A former Roman General seeks revenge against the emperor who betrayed him.",
         genre: "Action, Drama",
         rating: "R",
@@ -237,6 +248,7 @@ export async function registerRoutes(
       },
       {
         title: "The Shawshank Redemption",
+        status: "coming_soon",
         description: "Two imprisoned men bond over a number of years, finding solace and eventual redemption.",
         genre: "Drama",
         rating: "R",
@@ -252,6 +264,7 @@ export async function registerRoutes(
       },
       {
         title: "Top Gun: Maverick",
+        status: "coming_soon",
         description: "Maverick leads a dangerous mission with a new generation of Top Gun graduates.",
         genre: "Action, Drama",
         rating: "PG-13",
@@ -267,6 +280,7 @@ export async function registerRoutes(
       },
       {
         title: "Barbie",
+        status: "coming_soon",
         description: "Barbie and Ken navigate the real world with unexpected consequences.",
         genre: "Comedy, Fantasy",
         rating: "PG-13",
@@ -282,6 +296,7 @@ export async function registerRoutes(
       },
       {
         title: "Mission Impossible: Dead Reckoning",
+        status: "coming_soon",
         description: "Ethan Hunt faces his most dangerous mission yet as he confronts a mysterious entity.",
         genre: "Action, Thriller",
         rating: "PG-13",
@@ -297,6 +312,7 @@ export async function registerRoutes(
       },
       {
         title: "The Godfather",
+        status: "coming_soon",
         description: "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire.",
         genre: "Crime, Drama",
         rating: "R",
@@ -312,6 +328,7 @@ export async function registerRoutes(
       },
       {
         title: "Parasite",
+        status: "coming_soon",
         description: "A poor family schemes their way into employment with a wealthy household.",
         genre: "Thriller, Drama",
         rating: "R",
@@ -327,6 +344,7 @@ export async function registerRoutes(
       },
       {
         title: "Joker",
+        status: "coming_soon",
         description: "A failed stand-up comedian descends into mental illness and violence in Gotham City.",
         genre: "Crime, Drama",
         rating: "R",
@@ -342,6 +360,7 @@ export async function registerRoutes(
       },
       {
         title: "Pulp Fiction",
+        status: "coming_soon",
         description: "The lives of two mob hitmen, a boxer, and a gangster's wife intertwine in four tales.",
         genre: "Crime, Drama",
         rating: "R",

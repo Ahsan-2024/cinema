@@ -7,6 +7,7 @@ import { Navbar } from "@/components/Navbar";
 
 // Pages
 import Home from "@/pages/Home";
+import AllMovies from "@/pages/AllMovies";
 import MovieDetails from "@/pages/MovieDetails";
 import BookingPage from "@/pages/BookingPage";
 import AuthPage from "@/pages/AuthPage";
@@ -18,6 +19,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/movies" component={AllMovies} />
       <Route path="/movie/:id" component={MovieDetails} />
       <Route path="/book/:showtimeId" component={BookingPage} />
       <Route path="/auth" component={AuthPage} />

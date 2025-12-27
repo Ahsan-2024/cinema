@@ -2,9 +2,11 @@ import { useMovies } from "@/hooks/use-movies";
 import { MovieCard } from "@/components/MovieCard";
 import { Loader2, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useLocation } from "wouter";
 
 export default function Home() {
   const { data: movies, isLoading } = useMovies();
+  const [, setLocation] = useLocation();
 
   if (isLoading) {
     return (
@@ -14,10 +16,8 @@ export default function Home() {
     );
   }
 
-  // Group movies by genre logic or status could go here
-  // For now, we'll split them arbitrarily to mimic "Now Showing" vs "Coming Soon"
-  const nowShowing = movies?.slice(0, 4) || [];
-  const comingSoon = movies?.slice(4) || [];
+  const nowShowing = movies?.filter(m => m.status === "now_showing").slice(0, 4) || [];
+  const comingSoon = movies?.filter(m => m.status === "coming_soon").slice(0, 4) || [];
 
   return (
     <div className="min-h-screen bg-background pb-20">
@@ -66,7 +66,12 @@ export default function Home() {
             <h2 className="text-3xl font-display font-bold mb-2">Now Showing</h2>
             <p className="text-muted-foreground">Watch the latest movies in theaters</p>
           </div>
-          <Button variant="ghost" className="hidden sm:flex items-center gap-2 text-primary hover:text-primary hover:bg-primary/10">
+          <Button 
+            variant="ghost" 
+            onClick={() => setLocation("/movies")}
+            className="hidden sm:flex items-center gap-2 text-primary hover:text-primary hover:bg-primary/10"
+            data-testid="button-view-all-now-showing"
+          >
             View All <ArrowRight className="w-4 h-4" />
           </Button>
         </div>
@@ -86,7 +91,12 @@ export default function Home() {
                 <h2 className="text-3xl font-display font-bold mb-2">Coming Soon</h2>
                 <p className="text-muted-foreground">Get ready for upcoming blockbusters</p>
             </div>
-            <Button variant="ghost" className="hidden sm:flex items-center gap-2 text-primary hover:text-primary hover:bg-primary/10">
+            <Button 
+              variant="ghost" 
+              onClick={() => setLocation("/movies")}
+              className="hidden sm:flex items-center gap-2 text-primary hover:text-primary hover:bg-primary/10"
+              data-testid="button-view-all-coming-soon"
+            >
                 View All <ArrowRight className="w-4 h-4" />
             </Button>
             </div>
