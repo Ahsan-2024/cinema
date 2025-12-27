@@ -22,6 +22,8 @@ export const movies = pgTable("movies", {
   posterUrl: text("poster_url").notNull(),
   backdropUrl: text("backdrop_url").notNull(),
   releaseDate: timestamp("release_date"),
+  trailerUrl: text("trailer_url"),
+  cast: jsonb("cast").$type<{ name: string; image: string }[]>(),
 });
 
 export const cinemas = pgTable("cinemas", {
