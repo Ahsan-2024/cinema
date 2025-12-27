@@ -101,19 +101,28 @@ export default function MovieDetails() {
                 Get Tickets
               </Button>
               
-              <Dialog>
-                <DialogTrigger asChild>
-                  <Button variant="outline" size="lg" className="h-12 gap-2 rounded-full border-white/20 bg-white/5 hover:bg-white/10 backdrop-blur-sm">
-                    <Play className="w-4 h-4 fill-current" />
-                    Watch Trailer
-                  </Button>
-                </DialogTrigger>
-                <DialogContent className="max-w-4xl bg-black border-white/10 p-0 overflow-hidden">
-                  <div className="aspect-video w-full flex items-center justify-center bg-gray-900 text-muted-foreground">
-                    Trailer Placeholder
-                  </div>
-                </DialogContent>
-              </Dialog>
+              {movie.trailerUrl && (
+                <Dialog>
+                  <DialogTrigger asChild>
+                    <Button variant="outline" size="lg" className="h-12 gap-2 rounded-full border-white/20 bg-white/5 hover:bg-white/10 backdrop-blur-sm">
+                      <Play className="w-4 h-4 fill-current" />
+                      Watch Trailer
+                    </Button>
+                  </DialogTrigger>
+                  <DialogContent className="max-w-4xl bg-black border-white/10 p-0 overflow-hidden">
+                    <iframe 
+                      width="100%" 
+                      height="500" 
+                      src={movie.trailerUrl} 
+                      title={`${movie.title} Trailer`}
+                      frameBorder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                      allowFullScreen
+                      className="aspect-video w-full"
+                    />
+                  </DialogContent>
+                </Dialog>
+              )}
 
               <Button variant="ghost" size="icon" className="h-12 w-12 rounded-full hover:bg-white/10">
                 <Share2 className="w-5 h-5" />
